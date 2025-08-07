@@ -26,14 +26,7 @@ export default function Tabler({ parentWidth, parentHeight }: TablerProps) {
     ? Math.max(parentHeight - 50, 500)
     : Math.max(window.innerHeight - 150, 500);
 
-  // Grid configuration
-  const cellWidth = 100;
-  const cellHeight = 30;
-  const headerHeight = 40;
-  const rowHeaderWidth = 60;
-  const numRows = 20;
-  const numCols = 12;
-
+  // Data arrays
   const months = [
     "Jan",
     "Feb",
@@ -50,6 +43,17 @@ export default function Tabler({ parentWidth, parentHeight }: TablerProps) {
   ];
 
   const days = ["1-5", "6-10", "11-15", "16-20", "21-25", "26-30"];
+
+  // Grid configuration
+  const cellWidth = 100;
+  const cellHeight = 30;
+  const headerHeight = 40;
+  const rowHeaderWidth = 60;
+  const numCols = 12;
+  
+  // Calculate number of rows based on data
+  const totalDataRows = months.length * days.length; // 12 months * 6 day periods = 72 rows
+  const numRows = totalDataRows;
 
   // Sample data for the Excel-like table
   const generateSampleData = (): TableData => {
@@ -82,7 +86,7 @@ export default function Tabler({ parentWidth, parentHeight }: TablerProps) {
       return acc;
     }, []);
 
-    // Add row headers and data
+    // Add row headers and data - use evapotranspirationData.length
     for (let i = 1; i <= evapotranspirationData.length; i++) {
       const row: CellData[] = Array(numCols + 1)
         .fill(null)
