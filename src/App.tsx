@@ -159,7 +159,7 @@ const IrrigationDiagram = () => {
         {
           key: "HW",
           name: "Headworks",
-          type: null,
+          type: "Hw",
           class: "Hw",
           e_gate: 0,
           offset_x: 0.0,
@@ -416,7 +416,7 @@ const IrrigationDiagram = () => {
         nodeElement
           .append("rect")
           .attr("width", 60)
-          .attr("height", 20)
+          .attr("height", 35)
           .attr("x", -20)
           .attr("y", -10)
           .attr("fill", "#f97316") // Orange color
@@ -516,8 +516,8 @@ const IrrigationDiagram = () => {
         const riverGroup = nodeElement.append("g");
 
         // Create three wave paths
-        const waveHeight = 3;
-        const waveWidth = 16;
+        const waveHeight = 10;
+        const waveWidth = 29;
 
         // Function to create wave path
         const createWavePath = (yOffset: number) => {
@@ -630,16 +630,33 @@ const IrrigationDiagram = () => {
           break;
       }
 
+      let fontSize = "10px";
+      if (["Hw", "Ex", "Str"].includes(d.type as string)) fontSize = "14px";
+
       nodeElement
         .append("text")
         .text(labelText)
         .attr("x", xPos)
         .attr("y", yPos)
         .attr("text-anchor", textAnchor)
-        .attr("font-size", "10px")
+        .attr("font-size", fontSize)
         .attr("font-family", "Arial, sans-serif")
         .attr("fill", "#333")
         .attr("font-weight", "bold");
+
+      if (d.type === "TB") {
+        if (d.area_served) console.log("TB", { d });
+        nodeElement
+          .append("text")
+          .text(`${d?.area_served || 0} Ha.`)
+          .attr("x", xPos)
+          .attr("y", yPos + 13)
+          .attr("text-anchor", textAnchor)
+          .attr("font-size", "10px")
+          .attr("font-family", "Arial, sans-serif")
+          .attr("fill", "#333")
+          .attr("font-weight", "bold");
+      }
     });
 
     // Add tooltips
@@ -938,37 +955,45 @@ const InfoModal = ({ modalData, setModalData, nodes }: InfoModalProps) => {
             </div>
           </div>
 
-          <div style={dropdownStyle} onClick={toggleMusimTanam} role="button" tabIndex={0}>
+          <div
+            style={dropdownStyle}
+            onClick={toggleMusimTanam}
+            role="button"
+            tabIndex={0}
+          >
             <div>{irrigationInfo.rencanaPolaTanam}</div>
-            <div style={{ cursor: 'pointer' }}>{showMusimTanam ? '▼' : '▶'}</div>
+            <div style={{ cursor: "pointer" }}>
+              {showMusimTanam ? "▼" : "▶"}
+            </div>
           </div>
 
-          {showMusimTanam && irrigationInfo.musimTanam.map((mt, index) => (
-            <div key={index}>
-              <div style={rowStyle}>
-                <div style={{ fontWeight: "bold", color: "#0277bd" }}>
-                  {mt.name}
+          {showMusimTanam &&
+            irrigationInfo.musimTanam.map((mt, index) => (
+              <div key={index}>
+                <div style={rowStyle}>
+                  <div style={{ fontWeight: "bold", color: "#0277bd" }}>
+                    {mt.name}
+                  </div>
+                  <div>{mt.date}</div>
                 </div>
-                <div>{mt.date}</div>
+                {mt.description && (
+                  <div
+                    style={{
+                      paddingLeft: "15px",
+                      display: "flex",
+                      justifyContent: "space-between",
+                    }}
+                  >
+                    <div>• {mt.description}</div>
+                    {mt.area && (
+                      <div style={{ color: "#0277bd" }}>
+                        {Number(data.area_served).toFixed(1)} Ha.
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
-              {mt.description && (
-                <div
-                  style={{
-                    paddingLeft: "15px",
-                    display: "flex",
-                    justifyContent: "space-between",
-                  }}
-                >
-                  <div>• {mt.description}</div>
-                  {mt.area && (
-                    <div style={{ color: "#0277bd" }}>
-                      {Number(data.area_served).toFixed(1)} Ha.
-                    </div>
-                  )}
-                </div>
-              )}
-            </div>
-          ))}
+            ))}
 
           <div style={{ marginTop: "10px" }}>Pelaksanaan Musim Tanam</div>
 

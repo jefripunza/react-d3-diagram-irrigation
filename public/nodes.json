@@ -7059,7 +7059,10 @@
     "class": "TB",
     "e_gate": 0,
     "offset_x": 0.0,
-    "offset_y": 0
+    "offset_y": 0,
+    "area_served": 10,
+    "demand_rate": 1.2,
+    "loss_percent": 5
   },
   {
     "key": "L_Cpl_03_Ki",
@@ -7068,7 +7071,10 @@
     "class": "TB",
     "e_gate": 0,
     "offset_x": null,
-    "offset_y": 0
+    "offset_y": 0,
+    "area_served": 10,
+    "demand_rate": 1.2,
+    "loss_percent": 5
   },
   {
     "key": "L_Cpl_04_Ka",
@@ -7077,7 +7083,10 @@
     "class": "TB",
     "e_gate": 0,
     "offset_x": null,
-    "offset_y": 0
+    "offset_y": 0,
+    "area_served": 10,
+    "demand_rate": 1.2,
+    "loss_percent": 5
   },
   {
     "key": "L_Cpl_05_Ki",
@@ -7086,7 +7095,10 @@
     "class": "TB",
     "e_gate": 0,
     "offset_x": 20.0,
-    "offset_y": 0
+    "offset_y": 0,
+    "area_served": 10,
+    "demand_rate": 1.2,
+    "loss_percent": 5
   },
   {
     "key": "L_Cpl_06_Ka",
@@ -7095,7 +7107,10 @@
     "class": "TB",
     "e_gate": 0,
     "offset_x": null,
-    "offset_y": 0
+    "offset_y": 0,
+    "area_served": 10,
+    "demand_rate": 1.2,
+    "loss_percent": 5
   },
   {
     "key": "L_Cpl_07_Ka",
