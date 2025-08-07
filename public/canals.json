@@ -1,0 +1,402 @@
+[
+  {
+    "key": "L_M1",
+    "name": "Cipelang MC."
+  },
+  {
+    "key": "L_M1_S01",
+    "name": "Sumber SC."
+  },
+  {
+    "key": "L_M2",
+    "name": "Barat MC."
+  },
+  {
+    "key": "L_M2_S01",
+    "name": "Kerticala SC."
+  },
+  {
+    "key": "L_M2_S02",
+    "name": "Rancananggung SC."
+  },
+  {
+    "key": "L_M2_S03",
+    "name": "Wanakerta SC."
+  },
+  {
+    "key": "L_M2_S04",
+    "name": "Kalenberas SC."
+  },
+  {
+    "key": "L_M2_S05",
+    "name": "Pringga SC."
+  },
+  {
+    "key": "L_M2_S06",
+    "name": "Lengkrang SC."
+  },
+  {
+    "key": "L_M2_S07",
+    "name": "Tlakop SC."
+  },
+  {
+    "key": "L_M2_S08",
+    "name": "Kiapit SC."
+  },
+  {
+    "key": "L_M2_S09",
+    "name": "Pasir Angin SC."
+  },
+  {
+    "key": "L_M2_S10",
+    "name": "Cibereng SC."
+  },
+  {
+    "key": "L_M2_S11",
+    "name": "Cibereng SSC."
+  },
+  {
+    "key": "L_M2_S12",
+    "name": "Mecat SC."
+  },
+  {
+    "key": "L_M2_S13",
+    "name": "Ciluncat SC."
+  },
+  {
+    "key": "L_M2_S14",
+    "name": "Ranjeng SC."
+  },
+  {
+    "key": "L_M2_S15",
+    "name": "Plasah SC."
+  },
+  {
+    "key": "L_M2_S16",
+    "name": "Tipar SC."
+  },
+  {
+    "key": "L_M3",
+    "name": "Utara MC."
+  },
+  {
+    "key": "L_M3_S01",
+    "name": "Bangodua SC."
+  },
+  {
+    "key": "L_M3_S02",
+    "name": "Cangko SC."
+  },
+  {
+    "key": "L_M3_S03",
+    "name": "Tukdana SC."
+  },
+  {
+    "key": "L_M3_S04",
+    "name": "Karanggetas SC."
+  },
+  {
+    "key": "L_M3_S05",
+    "name": "Weru SC."
+  },
+  {
+    "key": "L_M3_S06",
+    "name": "Tlagasari SC."
+  },
+  {
+    "key": "L_M3_S07",
+    "name": "Waru SC."
+  },
+  {
+    "key": "L_M3_S08",
+    "name": "Langut SC."
+  },
+  {
+    "key": "L_M3_S09",
+    "name": "Pengulu SC."
+  },
+  {
+    "key": "L_M3_S10",
+    "name": "Sindang SC."
+  },
+  {
+    "key": "L_M3_S11",
+    "name": "Rambatan SC."
+  },
+  {
+    "key": "L_M3_S12",
+    "name": "Lamarantarung SC."
+  },
+  {
+    "key": "L_M3_S13",
+    "name": "Dempet SC."
+  },
+  {
+    "key": "L_M3_S14",
+    "name": "Panyingkiran SC."
+  },
+  {
+    "key": "L_M3_S15",
+    "name": "Cantigi Wetan SC."
+  },
+  {
+    "key": "L_M3_S16",
+    "name": "Cantigi Kulon SC."
+  },
+  {
+    "key": "L_M3_S17",
+    "name": "Pasekan SC."
+  },
+  {
+    "key": "R_M1",
+    "name": "Sindupraja MC."
+  },
+  {
+    "key": "R_M1_S01",
+    "name": "Ujungpule SC."
+  },
+  {
+    "key": "R_M1_S02",
+    "name": "Bondan SC."
+  },
+  {
+    "key": "R_M1_S03",
+    "name": "Bababoros SC."
+  },
+  {
+    "key": "R_M1_S04",
+    "name": "Ujunganom SC."
+  },
+  {
+    "key": "R_M1_S05",
+    "name": "Cadangpinggan SC."
+  },
+  {
+    "key": "R_M1_S06",
+    "name": "Sukareja SC."
+  },
+  {
+    "key": "R_M1_S07",
+    "name": "Kalensunda SC."
+  },
+  {
+    "key": "R_M1_S08",
+    "name": "Jagapura SC."
+  },
+  {
+    "key": "R_M1_S09",
+    "name": "Lungmalang SC."
+  },
+  {
+    "key": "R_M1_S10",
+    "name": "Mundu SC."
+  },
+  {
+    "key": "R_M1_S11",
+    "name": "Jagawuryan SC."
+  },
+  {
+    "key": "R_M1_S12",
+    "name": "Gadung SC."
+  },
+  {
+    "key": "R_M1_S13",
+    "name": "Kaplongan SC."
+  },
+  {
+    "key": "R_M1_S14",
+    "name": "Dutamati SC."
+  },
+  {
+    "key": "R_M1_S15",
+    "name": "Sipetung SC."
+  },
+  {
+    "key": "R_M1_S16",
+    "name": "Lamaran SC."
+  },
+  {
+    "key": "R_M1_S17",
+    "name": "Macan Ucul SC."
+  },
+  {
+    "key": "R_M1_S18",
+    "name": "Genggong SC."
+  },
+  {
+    "key": "R_M1_S19",
+    "name": "Dadap SC."
+  },
+  {
+    "key": "R_M1_S20",
+    "name": "Jlantir SC."
+  },
+  {
+    "key": "R_M1_S21",
+    "name": "Siwarak SC."
+  },
+  {
+    "key": "R_M1_S22",
+    "name": "Baladewa SC."
+  },
+  {
+    "key": "R_M1_S23",
+    "name": "Patian SC."
+  },
+  {
+    "key": "R_M1_S24",
+    "name": "Tumbaran SC."
+  },
+  {
+    "key": "R_M1_S25",
+    "name": "Sepelem SC."
+  },
+  {
+    "key": "R_M1_S26",
+    "name": "Tirtaupaya SC."
+  },
+  {
+    "key": "R_M1_S27",
+    "name": "Kesambi SC."
+  },
+  {
+    "key": "R_M1_S28",
+    "name": "Darung SC."
+  },
+  {
+    "key": "R_M1_S29",
+    "name": "Klontongan SC."
+  },
+  {
+    "key": "R_M1_S30",
+    "name": "Gunakasian SC."
+  },
+  {
+    "key": "R_M1_S31",
+    "name": "Tarik SC."
+  },
+  {
+    "key": "R_M1_S32",
+    "name": "Manggis SC."
+  },
+  {
+    "key": "R_M1_S33",
+    "name": "Sondol SC."
+  },
+  {
+    "key": "R_M1_S34",
+    "name": "Cilik SC."
+  },
+  {
+    "key": "R_M1_S35",
+    "name": "Teluk Agung SC."
+  },
+  {
+    "key": "R_M1_S36",
+    "name": "Daliran SC."
+  },
+  {
+    "key": "R_M1_S37",
+    "name": "Pancuran Mas SC."
+  },
+  {
+    "key": "R_M1_S38",
+    "name": "Nunggal SC."
+  },
+  {
+    "key": "R_M1_S39",
+    "name": "Lemah Abang SC."
+  },
+  {
+    "key": "R_M2",
+    "name": "Gegesik MC."
+  },
+  {
+    "key": "R_M2_S01",
+    "name": "Ujunggebang SC."
+  },
+  {
+    "key": "R_M2_S02",
+    "name": "Bundemire SC."
+  },
+  {
+    "key": "R_M2_S03",
+    "name": "Ciwaringin Utara SC."
+  },
+  {
+    "key": "R_M2_S04",
+    "name": "Srombyong SC."
+  },
+  {
+    "key": "R_M2_S05",
+    "name": "Ujungsemi SC."
+  },
+  {
+    "key": "R_M2_S06",
+    "name": "Situnggak SC."
+  },
+  {
+    "key": "R_M2_S07",
+    "name": "Ciwaringin Selatan SC."
+  },
+  {
+    "key": "R_M2_S08",
+    "name": "Tegal Gubuk SC."
+  },
+  {
+    "key": "R_M2_S09",
+    "name": "Arjawinangun SC."
+  },
+  {
+    "key": "R_M2_S10",
+    "name": "Arjawinangun Selatan SC."
+  },
+  {
+    "key": "R_M2_S11",
+    "name": "Sigranala SC."
+  },
+  {
+    "key": "R_M2_S12",
+    "name": "Pranguragan SC."
+  },
+  {
+    "key": "R_M2_S13",
+    "name": "Kroya SC."
+  },
+  {
+    "key": "R_M2_S14",
+    "name": "Ampel Gading SC."
+  },
+  {
+    "key": "R_M2_S15",
+    "name": "Kadung Dalem SC."
+  },
+  {
+    "key": "R_M2_S16",
+    "name": "Karang Kendal SC."
+  },
+  {
+    "key": "R_M2_S17",
+    "name": "Bulak SC."
+  },
+  {
+    "key": "R_M2_S18",
+    "name": "Bojong Kulon SC."
+  },
+  {
+    "key": "R_M2_S19",
+    "name": "Kreyo SC."
+  },
+  {
+    "key": "R_M2_S20",
+    "name": "Bojong Wetan SC."
+  },
+  {
+    "key": "R_M2_S21",
+    "name": "Bakung Selatan SC."
+  },
+  {
+    "key": "R_M2_S22",
+    "name": "Bakung Utara SC."
+  }
+]

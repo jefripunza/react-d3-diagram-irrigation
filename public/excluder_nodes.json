@@ -1,0 +1,30 @@
+[
+  {
+    "key": "R_Sd_01",
+    "name": "Excluder Sindupraja",
+    "name_direction": "bottom",
+    "type": null,
+    "class": "Ex",
+    "e_gate": 0,
+    "offset_x": 0.0,
+    "offset_y": 0,
+    "design_discharge": 300,
+    "current_discharge": 200,
+    "gate_opening": 1.0,
+    "loss_percent": 1
+  },
+  {
+    "key": "L_Cpl_01",
+    "name": "Excluder Cipelang",
+    "name_direction": "bottom",
+    "type": null,
+    "class": "Ex",
+    "e_gate": 0,
+    "offset_x": 0.0,
+    "offset_y": 0,
+    "design_discharge": 300,
+    "current_discharge": 200,
+    "gate_opening": 1.0,
+    "loss_percent": 1
+  }
+]
