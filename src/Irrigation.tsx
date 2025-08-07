@@ -108,8 +108,17 @@ interface PelaksanaanMusimTanam {
   kehilanganAir?: number;
 }
 
+// Props interface for IrrigationDiagram
+interface IrrigationDiagramProps {
+  parentWidth?: number;
+  parentHeight?: number;
+}
+
 // Irrigation Diagram Component
-export default function IrrigationDiagram() {
+export default function IrrigationDiagram({
+  parentWidth,
+  parentHeight,
+}: IrrigationDiagramProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [canals, setCanals] = useState<Canal[]>([]);
   const [nodes, setNodes] = useState<Node[]>([]);
@@ -118,15 +127,24 @@ export default function IrrigationDiagram() {
   const [error, setError] = useState<string | null>(null);
   const [modalData, setModalData] = useState<ModalData | null>(null);
 
-  // Diagram dimensions - use full width of the page
-  const width =
-    window.innerWidth ||
-    document.documentElement.clientWidth ||
-    document.body.clientWidth;
-  const height =
-    window.innerHeight ||
-    document.documentElement.clientHeight ||
-    document.body.clientHeight;
+  // Calculate dimensions based on parent props or window size
+  const width = parentWidth || window.innerWidth;
+  const height = parentHeight
+    ? Math.max(parentHeight - 100, 500)
+    : Math.max(window.innerHeight - 100, 500);
+
+  // Update dimensions on window resize if parent dimensions are not provided
+  useEffect(() => {
+    if (!parentWidth || !parentHeight) {
+      function handleResize() {
+        // This will trigger a re-render with new dimensions
+        setLoading((loading) => loading); // Simple state update to force re-render
+      }
+
+      window.addEventListener("resize", handleResize);
+      return () => window.removeEventListener("resize", handleResize);
+    }
+  }, [parentWidth, parentHeight]);
 
   // Fetch data from JSON files
   const fetchData = async () => {
@@ -650,7 +668,6 @@ export default function IrrigationDiagram() {
         .attr("font-weight", "bold");
 
       if (d.type === "TB") {
-        if (d.area_served) console.log("TB", { d });
         nodeElement
           .append("text")
           .text(`${d?.area_served || 0} Ha.`)
@@ -721,8 +738,6 @@ export default function IrrigationDiagram() {
           length: d.length,
         };
 
-        console.log("Processed edge data:", edgeData);
-
         setModalData({
           type: "edge",
           data: edgeData,
@@ -764,24 +779,24 @@ export default function IrrigationDiagram() {
   }
 
   return (
-    <div style={{ width: "100%", height: "100%", position: "relative" }}>
-      <div style={{ marginBottom: "10px", fontSize: "14px", color: "#666" }}>
-        <strong>Legend:</strong>
-        <span style={{ marginLeft: "20px" }}>🔵 Left Canal</span>
-        <span style={{ marginLeft: "20px" }}>🟢 Right Canal</span>
-        <span style={{ marginLeft: "20px" }}>🔴 Headworks</span>
-        <span style={{ marginLeft: "20px" }}>
-          | Drag nodes to rearrange | Scroll to zoom
-        </span>
-      </div>
+    <div
+      style={{
+        width: "100vw",
+        height: "100%",
+        position: "relative",
+        display: "flex",
+        flexDirection: "column",
+      }}
+    >
       <svg
         ref={svgRef}
-        width={width}
-        height={height}
+        width="100%"
+        height="100%"
         style={{
           border: "1px solid #ddd",
           borderRadius: "4px",
           backgroundColor: "#fafafa",
+          flex: 1,
         }}
       ></svg>
       <div style={{ marginTop: "10px", fontSize: "12px", color: "#888" }}>
@@ -807,7 +822,7 @@ export default function IrrigationDiagram() {
       </div>
     </div>
   );
-};
+}
 
 // Modal component
 interface InfoModalProps {
@@ -1083,13 +1098,6 @@ const InfoModal = ({ modalData, setModalData, nodes }: InfoModalProps) => {
   const sourceNode = nodes.find((n) => n.key === sourceKey);
   const targetNode = nodes.find((n) => n.key === targetKey);
 
-  console.log("Looking for nodes:", {
-    sourceKey,
-    targetKey,
-    sourceNode,
-    targetNode,
-    allNodes: nodes.map((n) => ({ key: n.key, name: n.name })),
-  });
   // For edges, show a simpler info panel
   return (
     <div
