@@ -288,6 +288,7 @@ export default function Tabler({ parentWidth, parentHeight }: TablerProps) {
           style={{
             display: "block",
             backgroundColor: "#fafafa",
+            marginBottom: "300px",
           }}
         />
       </div>
